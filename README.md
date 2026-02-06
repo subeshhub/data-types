@@ -1,6 +1,6 @@
 # data-types
 data types
 
-Integer.py
+Floting.py
 
-i was learn in this task how to divide the inters in python 
+i was learn in this task how to divide the floting points in python 
