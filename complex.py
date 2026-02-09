@@ -1,0 +1,10 @@
+num=1234
+print(num)
+print(type(num))
+# decimal to (bin,oct&hex)
+binary=bin(num)
+print("binary formate is : ", binary)
+octal=oct(num)
+print("octal formate is : ", octal)
+hexa_decimal=hex(num)
+print("hexa decimal formate is : ", hexa_decimal)

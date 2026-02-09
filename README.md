@@ -1,6 +1,10 @@
 # data-types
 data types
 
-Floting.py
+list.py
 
-i was learn in this task how to divide the floting points in python 
+i was learn in this task how list work in python 
+
+tuple.py
+
+i was learn in this program the stored data was permanent type of data was process the tuple in python
